@@ -1,9 +1,5 @@
 <div align="center">
 
-# Hey, I'm Jackson!
-
-*also known as* **0days**
-
 ```
 _______        .___                    
 \   _  \     __| _/____  ___.__. ______
