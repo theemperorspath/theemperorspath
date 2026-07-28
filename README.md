@@ -1,4 +1,3 @@
-<div align="center">
 ```python
          _nnnn_              0dayscyber@zypher
         dGGGGMMb             ------------
@@ -19,9 +18,6 @@ _)      \.___.,|     .'      --------
 ```
 
 -------
-
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/2cacd356-9239-4591-8327-678140cc3442" alt="Main banner">
 
 
 
