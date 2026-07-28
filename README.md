@@ -22,29 +22,6 @@ _)      \.___.,|     .'
 
 </div>
 
----
-
-## about
-
-```yaml
-name: Jackson Mittag
-
-roles:
-  - Founder @ Zypher
-  - Senior Penetration Tester @ GetConnects Australia
-
-specialties:
-  - Web Application Security
-  - Physical Red Teaming
-  - IoT Security
-  - Infrastructure Testing
-  - Source Code Review
-  - Vulnerability Research
-  - Security Automation
-```
-
----
-
 ## highlights
 
 - Founder of **Zypher**
@@ -52,7 +29,7 @@ specialties:
 - Top **4%** on TryHackMe
 - Multiple **CVE** discoveries including on multi-billion dollar companies
 - **8,000+** YouTube subscribers sharing offsec/bug bounty content
-- Passionate about offensive security research and tooling
+- Cyber sec educator teaching 100's of students per month
 
 ---
 
