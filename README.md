@@ -60,7 +60,7 @@ specialties:
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=python,javascript,bash,linux,windows,git,docker,nodejs,vscode,github,mysql,postgres" />
+<img src="https://skillicons.dev/icons?i=python,javascript,bash,linux,windows,git,docker,nodejs,vscode,github,mysql" />
 
 </p>
 
