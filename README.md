@@ -70,15 +70,15 @@ specialties:
 
 <p align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=0dayscyber&show_icons=true&hide_border=true&theme=tokyonight"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=theemperorspath&show_icons=true&hide_border=true&theme=tokyonight"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0dayscyber&layout=compact&hide_border=true&theme=tokyonight"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=theemperorspath&layout=compact&hide_border=true&theme=tokyonight"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=0dayscyber&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=theemperorspath&theme=tokyo-night&hide_border=true"/>
 
 </p>
 ---
