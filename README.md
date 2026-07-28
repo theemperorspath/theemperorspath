@@ -57,16 +57,6 @@ When I'm not hunting bugs or conducting penetration tests, you'll find me on the
       <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&color=000000" alt="Kali Linux" />
 </div>
 
-## Beyond Cybersecurity
-
-When I'm not in front of a terminal, I'm training and competing in **Mixed Martial Arts**. The parallels between combat sports and cybersecurity are striking:
-
-- **Strategy** over brute force
-- **Continuous learning** and adaptation
-- **Mental resilience** under pressure
-- **Respect** for your craft and opponents
-
----
 ## Attack Techniques & Specializations
 
 <div style="border: 2px solid #22F700; border-radius: 10px; padding: 20px; margin-bottom: 20px;">
