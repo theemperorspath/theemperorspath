@@ -65,18 +65,34 @@ specialties:
 </p>
 
 ---
-
-## github
+## GitHub
 
 <p align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=theemperorspath&show_icons=true&hide_border=true&theme=tokyonight"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=theemperorspath&layout=compact&hide_border=true&theme=tokyonight"/>
-
+  <img
+    height="170"
+    src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=theemperorspath&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"
+    alt="GitHub Stats"
+  />
+  <img
+    height="170"
+    src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=theemperorspath&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    alt="Top Languages"
+  />
 </p>
 
 <p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=theemperorspath&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=theemperorspath&theme=tokyo-night&hide_border=true"
+    alt="Contribution Graph"
+  />
+</p>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=theemperorspath&theme=tokyo-night&hide_border=true"/>
 
