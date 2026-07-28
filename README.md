@@ -94,9 +94,4 @@ specialties:
   />
 </p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=theemperorspath&theme=tokyo-night&hide_border=true"/>
-
-</p>
----
-
 </div>
