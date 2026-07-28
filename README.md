@@ -1,7 +1,3 @@
-<div align="center">
-
-# Jackson Mittag
-
 ```python
          _nnnn_              0dayscyber@zypher
         dGGGGMMb             -------------------
@@ -14,9 +10,9 @@
    fZP            SMMb       -----
    HZM            MMMM       Website:  https://zypher.sh
    FqM            MMMM       YouTube:  https://youtube.com/@0dayscyber
- __| ".        |\dS"qML      TryHackMe:https://tryhackme.com/p/theemperorspath
- |    `.       | `' \Zq      LinkedIn: https://linkedin.com/in/theemperorspath
-_)      \.___.,|     .'
+ __| ".        |\dS"qML      TryHackMe: https://tryhackme.com/p/theemperorspath
+ |    `.       | `' \Zq      LinkedIn:  https://linkedin.com/in/theemperorspath
+_)      \.___.,|     .'      
 \____   )MMMMMP|   .'        contact
      `-'       `--'          -------
                               jackson@zypher.sh
