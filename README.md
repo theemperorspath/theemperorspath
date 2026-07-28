@@ -1,13 +1,27 @@
 <div align="center">
+```python
+         _nnnn_              0dayscyber@zypher
+        dGGGGMMb             ------------
+       @p~qp~~qMb            Uptime: "17 years"
+       M|@||@) M|            Position: "Australia"
+       @,----.JM|            Languages: ["Python","JS","Bash"]
+      JS^\__/  qKL           OS: "Linux, Windows, OpenBSD"
+     dZP        qKRb         
+    dZP          qKKb        socials
+   fZP            SMMb       -------
+   HZM            MMMM       TryHackMe: ["https://tryhackme.com/p/theemperorspath"]
+   FqM            MMMM       Linkedin: ["https://www.linkedin.com/in/theemperorspath"]
+ __| ".        |\dS"qML    
+ |    `.       | `' \Zq      contact
+_)      \.___.,|     .'      --------
+\____   )MMMMMP|   .'        Email: "jackson@zypher.sh" 
+     `-'       `--'          
+```
 
-```
-_______        .___                    
-\   _  \     __| _/____  ___.__. ______
-/  /_\  \   / __ |\__  \<   |  |/  ___/
-\  \_/   \ / /_/ | / __ \\___  |\___ \ 
- \_____  / \____ |(____  / ____/____  >
-       \/       \/     \/\/         \/ 
-```
+-------
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/2cacd356-9239-4591-8327-678140cc3442" alt="Main banner">
 
 
 
