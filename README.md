@@ -18,7 +18,7 @@ _)      \.___.,|     .'
                               jackson@zypher.sh
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=8B5CF6&center=true&vCenter=true&width=900&lines=Founder+%40+Zypher;Senior+Penetration+Tester+%40+GetConnects+Australia;Top+4%25+TryHackMe;Web+%7C+Physical+%7C+IoT+Security;Multiple+CVE+Discoveries" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=8B5CF6&center=true&vCenter=true&width=900&lines=Founder+%40+Zypher.sh;Penetration+Tester+%40+Orro+Group;Top+4%25+TryHackMe;Web+%7C+Physical+%7C+IoT+Security;Multiple+CVE+Discoveries" />
 
 </div>
 
