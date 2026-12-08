@@ -1,7 +1,7 @@
 ```python
          _nnnn_              0dayscyber@zypher
         dGGGGMMb             -------------------
-       @p~qp~~qMb            Uptime: "17 years"
+       @p~qp~~qMb            Uptime: "18 years"
        M|@||@) M|            Location: "Australia"
        @,----.JM|            Languages: ["Python", "JavaScript", "Bash"]
       JS^\__/  qKL           OS: ["Linux", "Windows", "OpenBSD"]
@@ -24,8 +24,8 @@ _)      \.___.,|     .'
 
 ## highlights
 
-- Founder of **Zypher**
-- Senior Penetration Tester at **GetConnects Australia**
+- Founder of **Zypher.sh**
+- Penetration Tester at **Orro Group**
 - Top **4%** on TryHackMe
 - Multiple **CVE** discoveries including on multi-billion dollar companies
 - **8,000+** YouTube subscribers sharing offsec/bug bounty content
