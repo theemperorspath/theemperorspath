@@ -9,7 +9,7 @@
     dZP          qKKb        links
    fZP            SMMb       -----
    HZM            MMMM       Website:  https://zypher.sh
-   FqM            MMMM       YouTube:  https://youtube.com/@0dayscyber
+   FqM            MMMM       YouTube:  https://youtube.com/@seraph1m_sec
  __| ".        |\dS"qML      TryHackMe: https://tryhackme.com/p/theemperorspath
  |    `.       | `' \Zq      LinkedIn:  https://linkedin.com/in/theemperorspath
 _)      \.___.,|     .'      
